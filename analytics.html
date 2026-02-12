@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Analytics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header glass">
+<div class="avatar">👤</div>
+<h3 class="neon-text">Analytics Dashboard</h3>
+</div>
+
+<button class="back-btn" onclick="goBack()">← Back</button>
+
+<div class="analytics-row">
+
+<div class="stat glass">
+<h2 id="totalTasks">0</h2>
+<p>Total Tasks</p>
+</div>
+
+<div class="stat glass">
+<h2 id="completedTasks">0</h2>
+<p>Completed Tasks</p>
+</div>
+
+<div class="stat glass">
+<h2 id="pendingTasks">0</h2>
+<p>Pending Tasks</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script>updateAnalytics()</script>
+
+</body>
+</html>
